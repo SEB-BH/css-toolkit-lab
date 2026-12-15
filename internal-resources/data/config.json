@@ -1,0 +1,139 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "CSS Toolkit Lab",
+    "name": "css-toolkit-lab",
+    "type": "Lab"
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Part 1: Build a Visual Identity",
+          "dirName": "part-1",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Part 2: Improve the Toolkit",
+          "dirName": "part-2",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Final Challenge",
+          "dirName": "final-challenge",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Part 3: Responsive and Interactive CSS (optional)",
+          "dirName": "part-3",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Reference Materials",
+          "dirName": "references",
+          "type": "Content",
+          "videoUrl": ""
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "seb",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Part 1: Build a Visual Identity",
+          "dirName": "part-1",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Part 2: Improve the Toolkit",
+          "dirName": "part-2",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Final Challenge",
+          "dirName": "final-challenge",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Part 3: Responsive and Interactive CSS (optional)",
+          "dirName": "part-3",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Reference Materials",
+          "dirName": "references",
+          "type": "Content",
+          "videoUrl": ""
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}

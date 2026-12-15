@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delivery Dash</title>
+  <link rel="stylesheet" href="./css/toolkit.css">
+  
+  <script defer src="./js/app.js"></script>
+</head>
+<body>
+<header>
+    <nav aria-label="Main navigation">
+      <a href="./game.html">Delivery Dash</a>
+      <div>
+        <a href="#stats">Summary</a>
+        <a href="#deliveries">Deliveries</a>
+        <a href="#controls">Controls</a>
+      </div>
+    </nav>
+    <h1>🚚 Delivery Dash</h1>
+    <p>Complete your deliveries before the timer runs out!</p>
+  </header>
+  <main>
+    <section id="stats">
+      <h2>Shift Summary</h2>
+      <div>
+        <div><h3>Deliveries</h3><p>3 / 10</p></div>
+        <div><h3>Time Remaining</h3><p>45 seconds</p></div>
+        <div><h3>Battery</h3><p>80%</p></div>
+        <div><h3>Score</h3><p>300</p></div>
+      </div>
+    </section>
+    <section id="deliveries">
+      <h2>Available Deliveries</h2>
+      <div>
+        <article>
+          <h3>📦 Manama</h3>
+          <p>Distance: 2 km</p><p>Reward: 100 points</p>
+          <button>Accept Delivery</button>
+        </article>
+        <article>
+          <h3>📦 Muharraq</h3>
+          <p>Distance: 5 km</p><p>Reward: 200 points</p>
+          <button>Accept Delivery</button>
+        </article>
+        <article>
+          <h3>📦 Riffa</h3>
+          <p>Distance: 10 km</p><p>Reward: 300 points</p>
+          <button disabled>Unavailable</button>
+        </article>
+      </div>
+    </section>
+    <section id="updates">
+      <h2>Delivery Updates</h2>
+      <p>Delivery completed! You earned 100 points.</p>
+      <p>Unable to accept delivery. Battery too low.</p>
+    </section>
+    <section id="controls">
+      <h2>Game Controls</h2>
+      <div>
+        <button>Start Shift</button>
+        <button>Pause</button>
+        <button>Recharge</button>
+        <button>Reset Shift</button>
+        <button id="open-modal">How to Play</button>
+      </div>
+    </section>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <h2 id="modal-title">How to Play</h2>
+      <p>You are a delivery driver working in Bahrain.</p>
+      <ol>
+        <li>Start your shift.</li><li>Choose a delivery to complete.</li>
+        <li>Earn points for successful deliveries.</li><li>Keep an eye on your battery.</li>
+        <li>Complete 10 deliveries before time runs out.</li>
+      </ol>
+      <button id="close-modal">Close Instructions</button>
+    </dialog>
+  </main>
+  <footer>
+    <p>Delivery Dash | Browser-Based Game</p>
+    <a href="./index.html">Back to CSS Toolkit</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My CSS Toolkit</title>
+  <link rel="stylesheet" href="./css/toolkit.css">
+  
+  <script defer src="./js/app.js"></script>
+</head>
+<body>
+<header>
+    <nav aria-label="Main navigation">
+      <a href="./index.html">CSS Toolkit</a>
+      <div>
+        <a href="./portfolio.html">Portfolio</a>
+        <a href="./game.html">Game</a>
+      </div>
+    </nav>
+    <h1>My CSS Toolkit</h1>
+    <p>A collection of reusable website components.</p>
+  </header>
+  <main>
+    <section id="buttons">
+      <h2>Buttons</h2>
+      <div>
+        <button>Continue</button>
+        <button>Cancel</button>
+        <button>Save</button>
+        <button>Delete</button>
+        <button>Warning</button>
+        <button>Help</button>
+        <button disabled>Unavailable</button>
+      </div>
+    </section>
+    <hr>
+    <section id="cards">
+      <h2>Cards</h2>
+      <div>
+        <article>
+          <h3>Delivery Dash</h3>
+          <p>Complete deliveries before the timer runs out.</p>
+          <button>Play Game</button>
+        </article>
+        <article>
+          <h3>Developer Portfolio</h3>
+          <p>Explore my latest software projects.</p>
+          <button>View Projects</button>
+        </article>
+        <article>
+          <h3>Wireless Keyboard</h3>
+          <p>Price: BHD 15.000</p>
+          <button>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+    <hr>
+    <section id="forms">
+      <h2>Form Controls</h2>
+      <form>
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+        </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email">
+        </div>
+        <div>
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option>General Enquiry</option>
+            <option>Technical Support</option>
+            <option>Feedback</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Enter your message"></textarea>
+        </div>
+        <div>
+          <input type="checkbox" id="subscribe" name="subscribe">
+          <label for="subscribe">Send me updates</label>
+        </div>
+        <div><button type="button">Submit</button></div>
+      </form>
+    </section>
+    <hr>
+    <section id="feedback">
+      <h2>Feedback Messages</h2>
+      <p>Your changes have been saved successfully.</p>
+      <p>Something went wrong. Please try again.</p>
+    </section>
+    <hr>
+    <section id="box-sizing">
+      <h2>Box Sizing</h2>
+      <!-- This width is intentional: use it to test box sizing in Part 2. -->
+      <div style="width: 300px;">
+        <h3>Product Details</h3>
+        <p>This box should be exactly 300px wide, including padding and border.</p>
+      </div>
+    </section>
+    <hr>
+    <section id="layouts">
+      <h2>Layouts</h2>
+      <h3>Horizontal Layout</h3>
+      <div id="horizontal">
+        <div>Item 1</div><div>Item 2</div><div>Item 3</div>
+      </div>
+      <h3>Vertical Layout</h3>
+      <div id="vertical">
+        <div>Item 1</div><div>Item 2</div><div>Item 3</div>
+      </div>
+      <h3>Centred Layout</h3>
+      <!-- This height is intentional: use it to test vertical centring. -->
+      <div id="centred" style="height: 150px;">
+        <button>Centre Me</button>
+      </div>
+    </section>
+    <hr>
+    <section id="utilities">
+      <h2>Utility Classes</h2>
+      <p>This text should be centred.</p>
+      <p>This message should be hidden.</p>
+    </section>
+    <hr>
+    <section id="modals">
+      <h2>Modals</h2>
+      <button id="open-modal">Confirm Booking</button>
+      <dialog id="modal" aria-labelledby="modal-title">
+        <h3 id="modal-title">Confirm Your Booking</h3>
+        <p>Would you like to confirm your appointment?</p>
+        <button id="close-modal">Close</button>
+      </dialog>
+    </section>
+  </main>
+  <footer><p>My CSS Toolkit | Software Engineering Bootcamp</p></footer>
+</body>
+</html>
